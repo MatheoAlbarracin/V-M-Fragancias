@@ -123,13 +123,13 @@ nav > a:first-child {
     justify-content: center;
     overflow: hidden;
   }
-  .product-img-wrap img {
+.product-img-wrap img {
     height: 180px;
     width: auto;
     object-fit: contain;
     transition: transform 0.4s ease;
-    mix-blend-mode: normal;
-  }
+    mix-blend-mode: screen;
+}
   .product-card:hover .product-img-wrap img { transform: scale(1.05); }
 
   /* ── NAV ── */
@@ -581,7 +581,10 @@ nav {background:linear-gradient(180deg,rgba(19,25,33,.98),rgba(19,25,33,.9) 75%,
 #catalogo {background:#161c24;}
 .product-card,.decant-card {border:1px solid rgba(181,199,220,.16);background:linear-gradient(150deg,#252e39,#1b222b 65%);box-shadow:0 12px 30px rgba(0,0,0,.12);}
 .product-card:hover,.decant-card:hover {background:linear-gradient(145deg,#303b49,#202832);border-color:rgba(210,223,239,.35);}
-.product-img-wrap img {mix-blend-mode:normal;filter:drop-shadow(0 12px 18px rgba(0,0,0,.28));}
+.product-img-wrap img {
+    mix-blend-mode: screen;
+    filter: drop-shadow(0 12px 18px rgba(0,0,0,.28));
+}
 .product-price,.decant-price,.cart-total-price {color:#e0e9f3;}
 .filter-tab.active {color:#f0f5fa;border-color:#c4d0dc;}
 .contact-btn.primary,.reserve-btn:hover {background:linear-gradient(120deg,#e1eaf3,#aab9ca);color:#111820;}
